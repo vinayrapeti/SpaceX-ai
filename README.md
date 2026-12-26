@@ -2,7 +2,6 @@
 # 🚀 SpaceX.ai
 Nova
 
-
 ### Your Personal AI Assistant
 
 A personal AI assistant built with SwiftUI and powered
